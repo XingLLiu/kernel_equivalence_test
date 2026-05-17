@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 
 import src.metrics as metrics
 import src.kernels as kernels
-import src.bootstrap as bootstrap, compute_theta
+import src.bootstrap as bootstrap
 
 
 def run_mmd_equiv_tests(
@@ -79,7 +79,7 @@ def run_mmd_equiv_tests(
         mmd_nonsq = mmd_sq**0.5
 
         # compute radius if not specified
-        theta, gamma_alpha = compute_theta(
+        theta, gamma_alpha = bootstrap.compute_theta(
             boot_stats, alpha, compute_theta_by_power, theta, beta, theta_prime,
         )
 
@@ -262,7 +262,7 @@ def run_ksd_equiv_tests(
         ksd_nonsq = ksd_sq**0.5
 
         # compute radius if not specified
-        theta, gamma_alpha = compute_theta(
+        theta, gamma_alpha = bootstrap.compute_theta(
             boot_stats, alpha, compute_theta_by_power, theta, beta, theta_prime,
         )
 

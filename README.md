@@ -44,18 +44,18 @@ cd kernel_equivalence_test
 
 2. Create a virtual environment (recommended):
 ```bash
-python -m venv .env
+python3 -m venv .env
 source .env/bin/activate
 ```
 
 3. Install dependencies:
 ```bash
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 ```
 
 4. Install the package in development mode:
 ```bash
-pip install -e .
+pip3 install -e .
 ```
 
 # Quick Start
